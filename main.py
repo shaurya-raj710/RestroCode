@@ -20,14 +20,20 @@ while True:
         print(i)
     n = int(input("Enter the operation to be done: "))
     if n == 1:
+        print("Initializing Menu module......")
         menusection()
     elif n == 2:
+        ("Initializing orders module.......")
         orders()
     elif n == 3:
+        print("Initializing New customer module......")
         new_customer()
     elif n == 4:
+        print("Initializing Bill generator")
         bill_generator()
     elif n == 5:
+        print("Initializing bill splitor.....")
         bill_splitor()
     else:
+        print("Thank You Visit Again")
         break
